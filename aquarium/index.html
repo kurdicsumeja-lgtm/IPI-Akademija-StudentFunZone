@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquarium - IPI Akademija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>IPI AKADEMIJA | STUDENT FUN ZONE</h1>
+        <p>Dobro došli u podvodni svijet kreativnosti!</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Moj Akvarijum</h2>
+        <p class="opis">
+            Kreiraj svoj mali podvodni svijet, dodaj ribice,
+            biljke, ukrase i hrani svoje ljubimce!
+        </p>
+
+        <section class="akvarij">
+            <div class="voda" id="akvarij">
+                <p class="poruka">Tvoj podvodni svijet počinje ovdje!</p>
+            </div>
+            <div class="pijesak"></div>
+        </section>
+
+        <section class="kontrole">
+            <h3>Uredi svoj akvarij</h3>
+
+            <div class="dugmad">
+                <button id="dodajRibu">Dodaj ribicu</button>
+                <button id="dodajBiljku">Dodaj biljku</button>
+                <button id="dodajUkras">Dodaj ukras</button>
+                <button id="nahraniRibe">Nahrani ribice</button>
+            </div>
+
+            <div class="postavke">
+                <label for="bojaVode">Boja vode:</label>
+                <input type="color" id="bojaVode" value="#79c9ed">
+            </div>
+
+            <p class="uputa">
+                Klikni na element da ga označiš.
+                Možeš ga pomjerati i obrisati.
+            </p>
+
+            <button id="obrisiElement">Obriši odabrani element</button>
+            <button id="sacuvaj">Sačuvaj akvarij kao PNG</button>
+            <button id="sacuvajPDF">Sačuvaj akvarij kao PDF</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IPI Akademija Student Fun Zone</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>

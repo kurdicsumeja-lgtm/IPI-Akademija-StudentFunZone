@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewoirt" content="width=device-width, initial-scale=1.0">
+    <title>Interaktivni Whiteboard | IPI Akademija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <div class="header-content">
+            <span class="subtitle">IPI AKADEMIJA | STUDENT FUN ZONE</span>
+            <h1>Interaktivni Whiteboard</h1>
+            <p>Prostor za tvoje ideje, kreativnost i crtanje.</p>
+        </div>
+    </header>
+    
+    <main class="container">
+     
+         <section class="toolbar">
+
+             <div class="tool-group">
+                 <label for="colorPicker">Boja kista</label>
+                 <input type="color" id="colorPicker" value="#2563eb">
+
+             </div>
+
+             <div class="tool-group">
+                 <label for="brushSize">Veličina kista</label>
+                 <input type="range" id="brushSize" min="1" max="40" value="5">
+                 <span id="brushValue">5 px</span>
+             
+             </div>
+            
+             <div class="tool-gropu">
+                 <label for="backgroundColor">Pozadina</label>
+                 <input type="color" id="backgroundColor" value="#ffffff">
+             </div>
+ 
+             <div class="tool-buttons">
+                 <button id="drawBtn" class="active">Crtanje</button>
+                 <button id="eraserBtn">Gumica</button>
+                 <button id="undoBtn">Poništi</button>
+                 <button id="clearBtn" class="danger">Očisti ploču</button>
+             
+             </div>
+  
+             <div class="tool-buttons save-buttons">
+                 <button id="saveBtn">Sačuvaj PNG</button>
+                 <button id="pdfBtn">Sačuvaj PDF</button>
+                 <button id="emailBtn">Pošalji emailom</button>
+             </div>
+
+         </section>
+     
+         <section class="board-vontainer">
+             <div class="board-heading">
+                 <h2>Moja kreativna ploča</h2>
+                 <span>Slobodno crtaj i stvaraj!</span>
+             </div>
+           
+             <canvas id="whiteboard"></canvas>
+         </section>      
+   
+         <footer>
+             <p>IPI Akademija 2026 | Interaktivni Whiteboard</p>
+         </footer>
+ 
+    </main>
+ 
+    <!-- PROZOR ZA SLANJE E-MAILA -->
+    <div id="emailModal" class="modal">
+        <div class="modal-content">
+            <h2>Pošalji svoj crtež</h2>
+            <p>Unesi e-mail adresu primaoca.</p>
+ 
+            <input
+                type="email"
+                id="emailInput"
+                placeholder="ime@primjer.com"
+            >
+
+            <div class="modal-buttons">
+                <button id="sendEmailBtn">Pošalji</button>
+                <button id="cancelEmailBtn" class="danger">Poništi</button>
+            </div>
+        </div> 
+   </div>
+  
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+   <script src="javascript.js"></script>
+
+</body>
+</html>  

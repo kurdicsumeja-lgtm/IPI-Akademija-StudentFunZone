@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #24364b;
+}
+
+header {
+    background: #173b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dce8f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #173b63;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.opis {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #60758b;
+}
+
+.unos {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8e5;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+button {
+    background: #24649b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #173b63;
+}
+
+.kanbanTabla {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.kolona {
+    background: #dce8f5;
+    padding: 15px;
+    border-radius: 12px;
+    min-height: 300px;
+}
+
+.kolona h3 {
+    color: #173b63;
+    text-align: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #b8cce0;
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.zadatak {
+    background: white;
+    padding: 15px;
+    border-radius: 9px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    overflow-wrap: anywhere;
+}
+
+.zadatak h4 {
+    color: #173b63;
+    margin-bottom: 8px;
+}
+
+.zadatak p {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.prioritet {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.visok {
+    color: #c0392b;
+}
+
+.srednji {
+    color: #d68910;
+}
+
+.nizak {
+    color: #25834a;
+}
+
+.dugmad {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.dugmad button {
+    padding: 8px;
+    font-size: 12px;
+}
+
+.dugmeBrisi {
+    background: #b94141;
+}
+
+.dugmeBrisi:hover {
+    background: #922d2d;
+}
+
+footer {
+    background: #173b63;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+@media (max-width: 750px) {
+    .kanbanTabla {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 19px;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+}
+/* Poseban izgled Kanban Boarda */
+body {
+    background-color: #edf6ff;
+    background-image: radial-gradient(#b5d5ed 1px, transparent 1px);
+    background-size: 25px 25px;
+}
+
+/* Izgled tri Kanban kolone */
+.kolona:nth-child(1) {
+    background: #dceeff;
+    border-top: 5px solid #438ac4;
+}
+
+.kolona:nth-child(2) {
+    background: #e5f0ff;
+    border-top: 5px solid #2878b8;
+}
+
+.kolona:nth-child(3) {
+    background: #e2f4f0;
+    border-top: 5px solid #58a995;
+}
+/* Naslov Kanban Board */
+.container h2 {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 33px;
+    letter-spacing: 1px;
+    color: #14558b;
+}
+
+/* Opis ispod naslova */
+.container .opis {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+    color: #52738e;
+    letter-spacing: 0.5px;
+}

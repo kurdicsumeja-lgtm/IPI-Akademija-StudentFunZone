@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.page-header {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.subtitle {
+    font-size: 13px;
+    letter-spacing: 2px;
+    opacity: 0.85;
+}
+
+.page-header h1 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.page-header p {
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.toolbar {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.tool-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tool-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input[type="color"] {
+    width: 55px;
+    height: 38px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 140px;
+    cursor: pointer;
+}
+
+.tool-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+button.active {
+    background: #0f172a;
+}
+
+button.danger {
+    background: #dc2626;
+}
+
+button.danger:hover {
+    background: #b91c1c;
+}
+
+.board-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.board-heading {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.board-heading h2 {
+    font-size: 20px;
+}
+
+.board-heading span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+#whiteboard {
+    display: block;
+    width: 100%;
+    height: 500px;
+    background: white;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.modal-content h2 {
+    margin-bottom: 12px;
+}
+
+.modal-content p {
+    margin-bottom: 20px;
+    color: #64748b;
+}
+
+#emailInput {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+@media (max-width: 700px) {
+    .page-header h1 {
+        font-size: 27px;
+    }
+
+    .toolbar {
+        padding: 18px;
+        gap: 18px;
+    }
+
+    .tool-buttons {
+        width: 100%;
+    }
+
+    .tool-buttons button {
+        flex: 1 1 40%;
+    }
+
+    #whiteboard {
+        height: 350px;
+    }
+
+    .board-heading {
+        flex-direction: column;
+    }
+}
+/* Poseban izgled Whiteboarda */
+body {
+    background-color: #edf6ff;
+    background-image: radial-gradient(#b5d5ed 1px, transparent 1px);
+    background-size: 25px 25px;
+}
+
+/* Uređenje prostora za crtanje */
+.board-container {
+    border: 1px solid #c5def2;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(30, 91, 140, 0.12);
+}
+
+/* Okvir bijele površine za crtanje */
+#whiteboard {
+    border: 2px solid #9bc9e8;
+    border-radius: 12px;
+}
+/* Tamnija plava boja na Whiteboardu */
+.page-header {
+    background: linear-gradient(135deg, #102b5c, #174a91);
+}
+
+button {
+    background: #174a91;
+}
+
+button:hover {
+    background: #102b5c;
+}
+.page-header h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25);
+}

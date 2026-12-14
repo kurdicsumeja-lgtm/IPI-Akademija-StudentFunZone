@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #24364b;
+}
+
+header {
+    background: #173b63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dce8f5;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #173b63;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.opis {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #60758b;
+}
+
+.unos {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8e5;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+input[type="color"] {
+    width: 60px;
+    height: 40px;
+    cursor: pointer;
+}
+
+button {
+    background: #24649b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #173b63;
+}
+
+.tabla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.kartica {
+    padding: 20px;
+    border-radius: 12px;
+    min-height: 150px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.10);
+    overflow-wrap: anywhere;
+}
+/* Dodatni izgled - Visual Board */
+
+body {
+    background: linear-gradient(135deg, #edf7ff, #dceeff);
+}
+
+header {
+    background: linear-gradient(120deg, #123b63, #2878b8);
+    border-bottom: 5px solid #9bd5f5;
+}
+
+header h1 {
+    font-size: 29px;
+    letter-spacing: 1px;
+}
+
+.container {
+    max-width: 1150px;
+}
+
+.unos {
+    border: 1px solid #c5e2f7;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(30, 91, 140, 0.12);
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border: 1px solid #3994d6;
+    box-shadow: 0 0 5px #a6d9fa;
+}
+
+button {
+    background: #2878b8;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #124b78;
+    transform: translateY(-2px);
+}
+
+.kartica {
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(30, 91, 140, 0.13);
+    transition: 0.2s;
+}
+
+.kartica:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 20px rgba(30, 91, 140, 0.18);
+}
+
+footer {
+    border-top: 4px solid #9bd5f5;
+}
+
+.kartica h3 {
+    margin-bottom: 12px;
+    color: #173b63;
+}
+
+.kartica p {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.kartica button {
+    margin-top: 10px;
+    padding: 8px 12px;
+}
+
+#prazno {
+    text-align: center;
+    color: #718096;
+    grid-column: 1 / -1;
+    padding: 25px;
+}
+
+footer {
+    background: #173b63;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 19px;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+}
+/* Posebna pozadina Visual Boarda */
+
+body {
+    background-color: #edf6ff;
+    background-image:
+        radial-gradient(#9bc9e8 1.2px, transparent 1.2px);
+    background-size: 24px 24px;
+}
+
+/* Poseban izgled naslova Visual Board */
+.container h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    color: #14558b;
+}
+
+/* Poseban izgled opisa ispod naslova */
+.container .opis {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    letter-spacing: 0.5px;
+    color: #52738e;
+}
+
+/* Linije u pozadini sadržaja */
+
+.container {
+    background-image:
+        linear-gradient(rgba(70, 145, 195, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(70, 145, 195, 0.07) 1px, transparent 1px);
+    background-size: 30px 30px;
+    border-radius: 15px;
+}

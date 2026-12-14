@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board - IPI Akademija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>IPI AKADEMIJA | STUDENT FUN ZONE</h1>
+        <p>Organizuj svoje obaveze i prati napredak</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Kanban Board</h2>
+        <p class="opis">Planiraj zadatke, prati njihov napredak i organizuj svoje vrijeme.</p>
+
+        <section class="unos">
+            <input type="text" id="nazivZadatka" placeholder="Naziv zadatka...">
+            <textarea id="opisZadatka" placeholder="Opis zadatka..."></textarea>
+
+            <select id="prioritet">
+                <option value="Nizak">Nizak prioritet</option>
+                <option value="Srednji">Srednji prioritet</option>
+                <option value="Visok">Visok prioritet</option>
+            </select>
+
+            <button id="dodajZadatak">Dodaj zadatak</button>
+        </section>
+
+        <section class="kanbanTabla">
+
+            <div class="kolona">
+                <h3>Za uraditi</h3>
+                <div id="zaUraditi" class="lista"></div>
+            </div>
+
+            <div class="kolona">
+                <h3>U toku</h3>
+                <div id="uToku" class="lista"></div>
+            </div>
+
+            <div class="kolona">
+                <h3>Završeno</h3>
+                <div id="zavrseno" class="lista"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>IPI Akademija © Student Fun Zone</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>
