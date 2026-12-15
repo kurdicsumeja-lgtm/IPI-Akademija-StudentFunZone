@@ -9,21 +9,9 @@ HTML5 je korišten za izradu strukture stranice, CSS3 za dizaj i raspored elemen
 Projekat sadrži nekoliko aktivnosti: Bingo, Kviz, Whiteboard, Visual board, Kanban board i Aquarium.
 Bingo i Kviz funkcionalnosti su bile dostupne u početnoj verziji projekta, dok Whiteboard, Visual board, Kanban board i Aquarium su samostalno izrađene i prilagođene projektu.
 ## Struktura projekta 
-index.html - početna stranica projekta
-StudentFunZone.html - stranica sa svim aktivnostima
-kontakt.html - kontakt stranica
-popis.html - popis kurseva
-raspored.html - raspored kurseva
-css - CSS datoeteke
-slike - slke korištene u projektu
-whiteboard - datoteke Whiteboard aktinosti
-visualboard - datoteke Visual board aktivnosti
-kanabanboard - datoteke Kanban board aktivnosti
-aquarium - datoteke Aquarium aktivnosti
+U strukturi projekta imamo: index.html - početna stranica projekta, StudentFunZone.html - stranica sa svim aktivnostima, kontakt.html - kontakt stranica, popis.html - popis kurseva, raspored.html - raspored kurseva, css - CSS datoeteke, slike - slke korištene u projektu, whiteboard - datoteke Whiteboard aktinosti, visualboard - datoteke Visual board aktivnosti, kanabanboard - datoteke Kanban board aktivnosti i aquarium - datoteke Aquarium aktivnosti.
 ## Pokretanje projekta
-Otvoriti projekat u web pregledniku putem datoteke index.html
-Preuzeti GitHub repozitorij
-Za lokalno pokretanje može se koristiti XAMPP
+Projekat možemo pokrenuti na način da otvorimo projekat u web pregledniku putem datoteke index.html, preuzmemo GitHub repozitorij ili lokalno pokretanjem preko XAMPP-a.
 ## Način korištenja
 Korisnik na početnoj stranici može pristupiti Student Fun Zone prostoru te izabrati željenu aktivnost.
 Svaka od dostupnih aktivnosti ima svojstvene funkcionalnosti i omogućava jednostavno korištenje.
